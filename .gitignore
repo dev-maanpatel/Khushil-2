@@ -1,0 +1,26 @@
+# Secrets - never commit these
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Uploaded files, trained model and FAISS index
+backend/storage/
+
+# Claude Code settings
+.claude/
+
+# Personal notes, kept on this computer only
+docs/INTERVIEW_GUIDE.md

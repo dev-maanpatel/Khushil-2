@@ -1,0 +1,36 @@
+# Usage: copy .env.docker.example to .env, change the values, then run: docker compose up --build
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set it in .env}
+      MYSQL_DATABASE: resolveiq_db
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_0900_ai_ci
+    volumes: [mysql_data:/var/lib/mysql]
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      retries: 30
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: mysql+pymysql://root:${MYSQL_ROOT_PASSWORD}@mysql:3306/resolveiq_db?charset=utf8mb4
+      JWT_SECRET: ${JWT_SECRET:?Set it in .env}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+    ports: ["127.0.0.1:8000:8000"]
+    volumes:
+      - storage:/app/storage
+      - models:/home/resolveiq/.cache
+    depends_on:
+      mysql: { condition: service_healthy }
+
+  frontend:
+    build: ./frontend
+    ports: ["127.0.0.1:5173:80"]
+    depends_on: [backend]
+
+volumes:
+  mysql_data:
+  storage:
+  models:

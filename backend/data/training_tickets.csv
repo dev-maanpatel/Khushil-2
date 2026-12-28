@@ -1,0 +1,316 @@
+text,category
+laptop screen is flickering and goes black,Hardware
+keyboard keys not working on my laptop,Hardware
+laptop battery drains within one hour,Hardware
+computer does not turn on after pressing power button,Hardware
+mouse is not detected by the computer,Hardware
+external monitor shows no signal,Hardware
+laptop is overheating and fan is very loud,Hardware
+hard disk making clicking noise,Hardware
+docking station not charging my laptop,Hardware
+webcam not detected in meetings,Hardware
+headset microphone is not picking up my voice,Hardware
+desktop restarts by itself every few minutes,Hardware
+laptop hinge is broken and lid will not close,Hardware
+usb ports stopped working,Hardware
+need a replacement charger my adapter is damaged,Hardware
+blue screen error during startup,Hardware
+request for additional ram computer is very slow with large files,Hardware
+spilled water on my laptop,Hardware
+touchpad does not respond,Hardware
+speakers have no sound,Hardware
+second display resolution looks stretched,Hardware
+cpu fan is making a grinding noise,Hardware
+laptop shows no bootable device found,Hardware
+need a new laptop for a joining employee,Hardware
+the power supply unit smells burnt,Hardware
+excel crashes when I open a large spreadsheet,Software
+need microsoft office installed on my system,Software
+application shows license expired message,Software
+software installation fails with error code 1603,Software
+erp application is not opening,Software
+adobe acrobat freezes while editing a document,Software
+windows update is stuck at 30 percent,Software
+teams application keeps crashing during calls,Software
+please install python and visual studio code,Software
+browser extension is not working in chrome,Software
+accounting software gives runtime error,Software
+sap gui closes unexpectedly after login,Software
+word document will not save changes,Software
+need the latest version of zoom installed,Software
+power bi desktop report not loading,Software
+application is very slow after the last update,Software
+missing dll file error when starting the program,Software
+photoshop license activation failed,Software
+crm page shows internal server error,Software
+antivirus update made my design software stop opening,Software
+macro in the excel file is not running,Software
+request to upgrade java version for the billing tool,Software
+hr portal application shows blank page after update,Software
+program not responding when I export a report,Software
+uninstall old software that conflicts with autocad,Software
+wifi keeps disconnecting every few minutes,Network
+internet is very slow in our office,Network
+cannot connect to the vpn from home,Network
+no internet access on the third floor,Network
+ethernet cable is connected but no network,Network
+vpn connection times out after a few seconds,Network
+unable to reach the shared network drive,Network
+websites are not loading on any browser,Network
+wireless signal is weak in the meeting room,Network
+dns server not responding error,Network
+network drive disconnected and cannot be mapped again,Network
+video calls lag because of poor bandwidth,Network
+router in the branch office is down,Network
+getting ip address conflict message,Network
+cannot ping the internal server,Network
+remote desktop connection fails outside the office,Network
+guest wifi is not showing in the list,Network
+high packet loss while using the internal application,Network
+network switch in the server room has red lights,Network
+whole department lost connectivity,Network
+lan port at my desk is not working,Network
+vpn connected but internal sites do not open,Network
+proxy settings are blocking the internet connection,Network
+file downloads from the server are extremely slow,Network
+firewall is blocking access to the vendor website,Network
+forgot my windows password,Account Access
+my account is locked after wrong password attempts,Account Access
+please reset my password,Account Access
+need access to the finance shared folder,Account Access
+cannot log in to the hr portal invalid credentials,Account Access
+new employee needs a user account,Account Access
+two factor authentication code is not arriving,Account Access
+permission denied when opening the project folder,Account Access
+changed my phone and lost the authenticator app,Account Access
+request admin rights for the reporting tool,Account Access
+my login expired and I cannot sign in,Account Access
+please disable the account of an employee who left,Account Access
+need read access to the sales database,Account Access
+single sign on is not accepting my username,Account Access
+password reset link is not working,Account Access
+unable to unlock my user account,Account Access
+role change requires access to the manager dashboard,Account Access
+access denied message on sharepoint site,Account Access
+my username was changed and now login fails,Account Access
+need to add a team member to the security group,Account Access
+otp is not received during login,Account Access
+password expired while I was on leave,Account Access
+contractor needs temporary access for two weeks,Account Access
+I do not have permission to approve requests in the system,Account Access
+cannot sign in after changing my password,Account Access
+outlook is not receiving new emails,Email
+unable to send email with attachment,Email
+mailbox is full and I cannot receive messages,Email
+outlook keeps asking to configure my profile,Email
+emails are stuck in the outbox,Email
+calendar invites are not showing in outlook,Email
+need a shared mailbox for the support team,Email
+email signature is not appearing in new messages,Email
+important emails are going to the junk folder,Email
+cannot open the attachment received by mail,Email
+email not syncing on my phone,Email
+add me to the marketing distribution list,Email
+messages I send bounce back undelivered,Email
+outlook search does not find old emails,Email
+set up out of office auto reply,Email
+archived mails are missing from my mailbox,Email
+email delivery is delayed by several hours,Email
+recover an email I deleted by mistake,Email
+outlook shows disconnected at the bottom,Email
+client says my mail was rejected by their server,Email
+increase my mailbox storage limit,Email
+meeting room calendar cannot be booked in outlook,Email
+email forwarding rule is not working,Email
+create a new email id for the intern,Email
+outlook freezes when I open the inbox,Email
+received a suspicious email asking for my password,Security
+clicked on a phishing link by mistake,Security
+antivirus found malware on my computer,Security
+my files are encrypted and there is a ransom note,Security
+someone logged in to my account from another country,Security
+lost my office laptop while travelling,Security
+unknown program is running and sending data,Security
+popups appear saying my computer is infected,Security
+found an unknown usb drive in the parking area,Security
+customer data was shared with the wrong person,Security
+got an alert about an unauthorized login attempt,Security
+my company phone was stolen,Security
+fake invoice message pretending to be our director,Security
+virus warning after downloading a file,Security
+suspicious activity on the web server,Security
+an unknown person asked for my login code on the phone,Security
+ransomware message is displayed on the screen,Security
+browser redirects to strange websites,Security
+confidential document is visible to everyone,Security
+security certificate warning on the internal site,Security
+possible data breach in the customer portal,Security
+trojan detected by windows defender,Security
+i entered my password on a fake website,Security
+employee copied confidential files to a personal drive,Security
+spam message with a strange attachment was opened,Security
+printer is showing offline,Printer
+paper jam in the second floor printer,Printer
+printer prints blank pages,Printer
+toner is low please replace the cartridge,Printer
+cannot find the network printer on my computer,Printer
+print jobs are stuck in the queue,Printer
+printed pages have black lines,Printer
+scanner is not sending scans to my folder,Printer
+printer driver is missing,Printer
+printer asks for a pin code to print,Printer
+colour printing is not working only black,Printer
+print quality is very faint,Printer
+printer makes a loud noise while printing,Printer
+double sided printing option is missing,Printer
+printer takes too long to print one page,Printer
+label printer is printing misaligned labels,Printer
+photocopier shows a service error,Printer
+need the printer set up on my new laptop,Printer
+printing the wrong paper size,Printer
+printer tray is broken,Printer
+printer spooler service keeps stopping,Printer
+ink is leaking from the printer,Printer
+cannot scan documents to pdf from the copier,Printer
+printer prints strange characters,Printer
+the printer near reception does not respond,Printer
+laptop will not switch on even with the charger connected,Hardware
+the screen of my laptop is cracked,Hardware
+monitor turns off randomly while I am working,Hardware
+my keyboard types the wrong letters,Hardware
+wireless mouse stops moving after some time,Hardware
+laptop gets very hot and shuts down,Hardware
+battery is swollen and the laptop cover is lifting,Hardware
+charger is plugged in but the laptop is not charging,Hardware
+hdmi port on my laptop is loose,Hardware
+dock does not detect my two monitors,Hardware
+desktop computer makes beeping sound and does not start,Hardware
+headphones are not detected when I plug them in,Hardware
+laptop camera shows a black picture,Hardware
+broken key on the laptop keyboard,Hardware
+the monitor has a vertical line on the display,Hardware
+my pc freezes and I have to hold the power button,Hardware
+need a bigger hard drive disk is failing,Hardware
+laptop fan runs loudly all day,Hardware
+request a new mouse and keyboard,Hardware
+usb device is not recognised on my desktop,Hardware
+word crashes every time I open a document,Software
+please install the latest version of the application,Software
+excel file does not open and shows an error,Software
+license for the software has expired,Software
+teams app does not start after the update,Software
+installation of the program stops with an error message,Software
+sap application is slow and freezes,Software
+the erp software shows an error when I save an invoice,Software
+need tableau installed on my machine for reports,Software
+windows update failed and applications are not opening,Software
+chrome browser crashes when I open many tabs,Software
+powerpoint is not responding,Software
+application closes by itself without an error,Software
+crm application does not load customer records,Software
+request to install a pdf editor,Software
+the software asks for a product key,Software
+excel formulas are not calculating after the update,Software
+the attendance app shows a server error,Software
+please update autocad to the new version,Software
+zoom app cannot share the screen after the update,Software
+wifi is not working in the conference room,Network
+vpn does not connect from my home internet,Network
+internet connection drops during video calls,Network
+no network connection on my desk,Network
+office internet is down for everyone,Network
+cannot connect to the office wifi with my laptop,Network
+vpn disconnects again and again,Network
+shared drive on the network is not reachable,Network
+network is slow when copying files to the server,Network
+wifi shows connected but no internet,Network
+network cable port on the wall is dead,Network
+the internet speed is very low today,Network
+vpn shows a gateway not reachable error,Network
+branch office cannot reach the head office network,Network
+wifi signal drops when I move to another floor,Network
+all websites are loading slowly,Network
+ping to the server fails from my floor,Network
+vpn client is stuck on connecting,Network
+router restarted and the network is still down,Network
+our team lost the internet connection,Network
+I forgot my password and cannot log in,Account Access
+account locked please unlock it,Account Access
+password reset required for my user account,Account Access
+I need access to a shared folder,Account Access
+login fails with invalid username or password,Account Access
+create a login account for a new employee,Account Access
+authenticator app does not show the code,Account Access
+access denied when I open the project site,Account Access
+I need permission to edit files in the team folder,Account Access
+my account is disabled and I cannot log in,Account Access
+password change is not accepted by the portal,Account Access
+please give my colleague access to the payroll system,Account Access
+one time code for login does not come to my phone,Account Access
+remove access for a person who changed teams,Account Access
+unable to log in after returning from leave,Account Access
+locked out of my account this morning,Account Access
+need permission to view the finance dashboard,Account Access
+username is not recognised at login,Account Access
+reset the two factor authentication for my new phone,Account Access
+grant database access to a new developer,Account Access
+outlook does not open my mailbox,Email
+I am not getting any emails since morning,Email
+cannot send emails to external customers,Email
+email with attachment is not going out,Email
+outlook is stuck on loading profile,Email
+my inbox is full,Email
+emails from a client go to spam,Email
+meeting invitation did not arrive in my calendar,Email
+please create a shared mailbox for our team,Email
+outlook calendar does not sync with my phone,Email
+sent emails are not showing in the sent folder,Email
+add a new employee to the email group,Email
+mail delivery failed message when sending email,Email
+I accidentally deleted an email folder,Email
+outlook keeps asking for the mail server settings,Email
+change the display name on my email address,Email
+large attachment cannot be sent by email,Email
+emails arrive many hours late,Email
+automatic reply in outlook is not working,Email
+mailbox storage quota exceeded,Email
+got a phishing email that looks like it is from the bank,Security
+suspicious email with a strange link,Security
+I opened a phishing link and entered my password,Security
+virus found on my laptop,Security
+malware alert from the antivirus,Security
+my account was hacked,Security
+ransomware has encrypted my files,Security
+my work laptop was stolen from the car,Security
+lost my office phone with company data,Security
+unauthorized login to my account from an unknown location,Security
+someone is using my account without permission,Security
+strange popups and unknown programs on my computer,Security
+sensitive customer data was sent to the wrong address,Security
+fake email from the ceo asking for money,Security
+suspicious file was downloaded and opened,Security
+security alert says my password was leaked,Security
+unknown device is connected to my account,Security
+antivirus is disabled and cannot be turned on,Security
+possible hacking attempt on our website,Security
+a stranger was asking for employee passwords,Security
+printer is not printing,Printer
+office printer is offline for our team,Printer
+printer has a paper jam,Printer
+print queue is stuck and documents are not printing,Printer
+printer shows low toner,Printer
+the printer prints only half of the page,Printer
+cannot add the printer to my laptop,Printer
+scanner on the copier is not working,Printer
+printouts have black stripes,Printer
+printer is printing very light text,Printer
+printer keeps showing a paper tray error,Printer
+need new ink cartridge for the printer,Printer
+document prints in the wrong colours,Printer
+printer is not found on the network,Printer
+print job disappears without printing,Printer
+printer is very slow today,Printer
+scan to email from the printer is not working,Printer
+printer needs to be connected to a new computer,Printer
+stapler on the big copier is broken,Printer
+printer prints extra blank pages,Printer

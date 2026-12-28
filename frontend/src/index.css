@@ -1,0 +1,63 @@
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif;
+  --color-navy: #101828;
+  --color-brand: #4f46e5;
+  --color-info: #3b82f6;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+  /* These change with the theme */
+  --color-page: var(--page);
+  --color-card: var(--card);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-tint: var(--tint);
+  --color-accent: var(--accent);
+}
+
+:root {
+  --page: #f8fafc;
+  --card: #ffffff;
+  --line: #e4e7ec;
+  --ink: #101828;
+  --soft: #566275;
+  --tint: #f1f3f9;
+  --accent: #4f46e5;
+}
+
+.dark {
+  color-scheme: dark;
+  --page: #0b1120;
+  --card: #131c2f;
+  --line: #263248;
+  --ink: #f1f5f9;
+  --soft: #9fadc2;
+  --tint: #1c2740;
+  --accent: #a5b4fc;
+}
+
+@layer base {
+  body { @apply bg-page text-ink text-sm antialiased; }
+  button:not(:disabled) { cursor: pointer; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-info; }
+  h1, h2, h3 { text-wrap: balance; }
+}
+
+@layer components {
+  .card { @apply bg-card border border-line rounded-xl; }
+  .input { @apply w-full bg-card border border-line rounded-lg px-3 py-2 text-ink placeholder:text-soft/70 transition-colors hover:border-soft/50; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 font-medium transition-colors disabled:opacity-50 whitespace-nowrap; }
+  .btn-primary { @apply bg-brand text-white hover:not-disabled:bg-indigo-700; }
+  .btn-ghost { @apply border border-line bg-card text-ink hover:not-disabled:bg-tint; }
+  .btn-danger { @apply bg-red-600 text-white hover:not-disabled:bg-red-700; }
+  .th { @apply px-4 py-2.5 text-left text-xs font-medium text-soft whitespace-nowrap; }
+  .td { @apply px-4 py-3 align-middle; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
